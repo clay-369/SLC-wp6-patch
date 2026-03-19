@@ -1,0 +1,16 @@
+# version: "3.8"
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+
+  react-native-app:
+    build: ./react_native_app
+    ports:
+      - "8081:8081"
+    volumes:
+      - ./react_native_app:/app
